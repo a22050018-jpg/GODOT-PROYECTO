@@ -1,0 +1,151 @@
+[gd_scene load_steps=15 format=3 uid="uid://upt1sji0ghag"]
+
+[ext_resource type="Script" uid="uid://5mr7fc2oyeut" path="res://Escenas/2. Seleccion de personaje/seleccion_de_personaje.gd" id="1_awhp4"]
+[ext_resource type="Texture2D" uid="uid://rncgxkkuho55" path="res://Escenas/1.1 personajes/TRECH (ismael personaje)/TRECH/TRECH_b/iconoTRECH2.png" id="2_c404j"]
+[ext_resource type="PackedScene" uid="uid://dgil46gy4xfml" path="res://Escenas/2. Seleccion de personaje/fireflies.tscn" id="2_qyrom"]
+[ext_resource type="Texture2D" uid="uid://cujd0oo8cjbw" path="res://Escenas/1.1 personajes/TRECH (ismael personaje)/TRECH/TRECH_b/iconoTRECHselect.png" id="3_1v1vv"]
+[ext_resource type="Texture2D" uid="uid://drmdnudmfdgwh" path="res://Escenas/2. Seleccion de personaje/pa quitar.png" id="3_qyrom"]
+[ext_resource type="Theme" uid="uid://ck5wuqbmx6t0p" path="res://Escenas/new_theme.tres" id="6_2tj3f"]
+[ext_resource type="Theme" uid="uid://cliuats6jc413" path="res://Escenas/botones.tres" id="7_ji4p3"]
+[ext_resource type="Texture2D" uid="uid://x4k1s0uasenj" path="res://Escenas/2. Seleccion de personaje/fondoPersonajeDos.png" id="7_tpysw"]
+[ext_resource type="Texture2D" uid="uid://box4h7o72hadl" path="res://Escenas/1.1 personajes/Caballero/caballero_icon_buen.png" id="7_xtg0g"]
+[ext_resource type="Texture2D" uid="uid://3114675oys5b" path="res://Escenas/1.1 personajes/Caballero/caballero_icon_select_buen.png" id="8_3q7l3"]
+[ext_resource type="Texture2D" uid="uid://mmgjlfpasi1g" path="res://Escenas/1.1 personajes/Samurai/samurai_icon.png" id="8_a61n7"]
+[ext_resource type="Texture2D" uid="uid://8xytbvobc061" path="res://Escenas/1.1 personajes/safeimagekit-Gemini_Generated_Image_3x4o1s3x4o1s3x4o.png" id="9_651dl"]
+[ext_resource type="Texture2D" uid="uid://2aulw8tb84k5" path="res://Escenas/1.1 personajes/Samurai/samurai_icon_select.png" id="9_xtg0g"]
+[ext_resource type="Texture2D" uid="uid://cl7pjvhpvfr45" path="res://Escenas/1.1 personajes/safeimagekit-aleatorio.png" id="10_a61n7"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_awhp4")
+metadata/_edit_lock_ = true
+
+[node name="Fireflies" parent="." instance=ExtResource("2_qyrom")]
+material = null
+position = Vector2(239, 132)
+
+[node name="marco" type="TextureRect" parent="."]
+z_index = 10
+layout_mode = 0
+offset_left = 121.0
+offset_top = 18.0
+offset_right = 357.0
+offset_bottom = 247.0
+texture = ExtResource("3_qyrom")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+z_index = -5
+layout_mode = 0
+offset_top = -4.0
+offset_right = 481.0
+offset_bottom = 271.0
+texture = ExtResource("7_tpysw")
+expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -52.0
+offset_top = -52.0
+offset_right = 52.0
+offset_bottom = 52.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="TRECH" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_c404j")
+texture_pressed = ExtResource("3_1v1vv")
+texture_hover = ExtResource("3_1v1vv")
+texture_focused = ExtResource("3_1v1vv")
+
+[node name="caballero" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("7_xtg0g")
+texture_hover = ExtResource("8_3q7l3")
+
+[node name="samurai" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("8_a61n7")
+texture_hover = ExtResource("9_xtg0g")
+
+[node name="boton4" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("9_651dl")
+
+[node name="Aleatorio" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("10_a61n7")
+
+[node name="boton6" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("9_651dl")
+
+[node name="boton7" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("9_651dl")
+
+[node name="boton8" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("9_651dl")
+
+[node name="boton9" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("9_651dl")
+
+[node name="Regresar" type="Button" parent="."]
+z_index = 20
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -59.0
+offset_top = 55.0
+offset_right = 68.0
+offset_bottom = 79.0
+grow_horizontal = 2
+theme = ExtResource("7_ji4p3")
+text = "Regresar"
+
+[node name="LabelPreview" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -119.0
+offset_top = 18.0
+offset_right = 119.0
+offset_bottom = 33.0
+grow_horizontal = 2
+theme = ExtResource("6_2tj3f")
+text = "Jugador 1: selecciona tu personaje"
+
+[node name="Confirmar" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -78.5
+offset_top = -31.0
+offset_right = 78.5
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("7_ji4p3")
+text = "Confirmar"
+
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]
+[connection signal="pressed" from="Confirmar" to="." method="_on_confirmar_pressed"]

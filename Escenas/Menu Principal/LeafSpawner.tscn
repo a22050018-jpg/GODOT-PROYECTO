@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://bji6pr33146k3"]
+
+[ext_resource type="Script" uid="uid://dqoaudm66keni" path="res://Escenas/Menu Principal/leaf_spawner.gd" id="1_pe6xl"]
+[ext_resource type="Shader" uid="uid://cjdgc8nbjka71" path="res://shaders/leaf_shader.gdshader" id="2_fcc8w"]
+[ext_resource type="Texture2D" uid="uid://b8k5atgrrfioe" path="res://Escenas/Menu Principal/leaf.png" id="3_pcvsf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pcvsf"]
+shader = ExtResource("2_fcc8w")
+shader_parameter/seed = 0.0
+shader_parameter/flutter_amp = 0.3
+shader_parameter/flutter_freq = 6.0
+shader_parameter/spin = 0.8
+shader_parameter/hue_shift = 0.0
+
+[node name="LeafSpawner" type="Node2D"]
+script = ExtResource("1_pe6xl")
+
+[node name="MultiMeshInstance2D" type="MultiMeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_pcvsf")
+texture = ExtResource("3_pcvsf")

@@ -1,0 +1,119 @@
+[gd_scene load_steps=12 format=3 uid="uid://b8fn8l2rmpckn"]
+
+[ext_resource type="Script" uid="uid://dwjgcjtl75bax" path="res://Escenas/3. Seleccion de mapa/seleccion_de_mapa.gd" id="1_5xe0n"]
+[ext_resource type="Texture2D" uid="uid://0uc5r561yepj" path="res://Escenas/3. Seleccion de mapa/fondoMapasDos.png" id="2_ek0fc"]
+[ext_resource type="Texture2D" uid="uid://dnful7ahncto3" path="res://Escenas/2. Seleccion de personaje/64x64.png" id="2_i1s8s"]
+[ext_resource type="Texture2D" uid="uid://l8ot48db7ig3" path="res://Escenas/3. Seleccion de mapa/prueba de mapa-----1.png" id="3_b658d"]
+[ext_resource type="Shader" uid="uid://d3xdlc8nll66h" path="res://shaders/levitacion.gdshader" id="3_ek0fc"]
+[ext_resource type="Texture2D" uid="uid://bcid2kcheflet" path="res://Escenas/1. UNISIERRA primer mapa/mapaSalonB.png" id="5_2brvi"]
+[ext_resource type="Texture2D" uid="uid://mmou35umgvjk" path="res://Escenas/3. Seleccion de mapa/escenarioRandom.png" id="6_2brvi"]
+[ext_resource type="Theme" uid="uid://cliuats6jc413" path="res://Escenas/botones.tres" id="6_vc607"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ek0fc"]
+shader = ExtResource("3_ek0fc")
+shader_parameter/float_speed = 2.0
+shader_parameter/float_amplitude = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vc607"]
+shader = ExtResource("3_ek0fc")
+shader_parameter/float_speed = 2.0
+shader_parameter/float_amplitude = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2brvi"]
+shader = ExtResource("3_ek0fc")
+shader_parameter/float_speed = 2.0
+shader_parameter/float_amplitude = 1.0
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5xe0n")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 270.0
+texture = ExtResource("2_ek0fc")
+expand_mode = 1
+
+[node name="escenarioCompletoMapa" type="TextureButton" parent="."]
+material = SubResource("ShaderMaterial_ek0fc")
+layout_mode = 2
+offset_left = 16.0
+offset_top = 100.0
+offset_right = 98.0
+offset_bottom = 177.0
+texture_normal = ExtResource("3_b658d")
+ignore_texture_size = true
+stretch_mode = 4
+
+[node name="escenarioCompletoSalon" type="TextureButton" parent="."]
+material = SubResource("ShaderMaterial_vc607")
+layout_mode = 2
+offset_left = 322.0
+offset_top = 148.0
+offset_right = 411.0
+offset_bottom = 236.0
+texture_normal = ExtResource("5_2brvi")
+ignore_texture_size = true
+stretch_mode = 4
+
+[node name="escenarioRandom" type="TextureButton" parent="."]
+material = SubResource("ShaderMaterial_2brvi")
+layout_mode = 0
+offset_left = 157.0
+offset_top = -4.0
+offset_right = 318.0
+offset_bottom = 138.0
+texture_normal = ExtResource("6_2brvi")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="node_2d2" type="TextureButton" parent="."]
+material = SubResource("ShaderMaterial_2brvi")
+layout_mode = 2
+offset_left = 393.0
+offset_top = 26.0
+offset_right = 457.0
+offset_bottom = 90.0
+texture_normal = ExtResource("2_i1s8s")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 0
+offset_left = 1437.0
+offset_top = -221.0
+offset_right = 2222.0
+offset_bottom = 2173.0
+
+[node name="ConfirmarMapa" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 95.0
+offset_right = 143.0
+offset_bottom = 121.0
+grow_vertical = 0
+theme = ExtResource("6_vc607")
+text = "Confirmar"
+
+[node name="Regresar" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -474.0
+offset_top = 241.0
+offset_right = -363.0
+offset_bottom = 269.0
+grow_horizontal = 0
+theme = ExtResource("6_vc607")
+text = "Regresar"
+
+[connection signal="pressed" from="ConfirmarMapa" to="." method="_on_confirmar_mapa_pressed"]
+[connection signal="pressed" from="Regresar" to="." method="_on_regresar_pressed"]

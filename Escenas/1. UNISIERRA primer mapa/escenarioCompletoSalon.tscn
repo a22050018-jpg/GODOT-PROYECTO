@@ -1,0 +1,61 @@
+[gd_scene load_steps=8 format=3 uid="uid://diw4m7nn8vcqj"]
+
+[ext_resource type="Script" uid="uid://8o8h8gnomtsj" path="res://Escenas/1. UNISIERRA primer mapa/escenario_completo_salon.gd" id="1_8eibc"]
+[ext_resource type="Texture2D" uid="uid://b34x5j12hymc7" path="res://Escenas/1. UNISIERRA primer mapa/mapaSalonFondo.jpg" id="2_8eibc"]
+[ext_resource type="PackedScene" uid="uid://2o0bk7ccpsb1" path="res://Escenas/1. UNISIERRA primer mapa/mapaSalon.tscn" id="3_8eibc"]
+[ext_resource type="Script" uid="uid://ct2itf8m8m2kx" path="res://Escenas/1. UNISIERRA primer mapa/CameraFollow.gd" id="4_0c8iv"]
+[ext_resource type="PackedScene" uid="uid://dx3j3ikdtqfp6" path="res://Escenas/Pausa/pausa.tscn" id="5_jxabh"]
+[ext_resource type="PackedScene" uid="uid://dha4b3ad0npix" path="res://Escenas/hud/hud.tscn" id="6_rlqxi"]
+[ext_resource type="PackedScene" uid="uid://bkggqadpbquqb" path="res://Escenas/KillZone/kill_zone.tscn" id="7_540la"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_8eibc")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0.529412, 0.517647, 0.533333, 0.976471)
+offset_left = -47.0
+offset_top = -85.0
+offset_right = 514.0
+offset_bottom = 248.0
+texture = ExtResource("2_8eibc")
+expand_mode = 1
+
+[node name="StaticBody2D" parent="." instance=ExtResource("3_8eibc")]
+position = Vector2(237, 189)
+scale = Vector2(0.7, 0.7)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(240, 137)
+position_smoothing_speed = 1.0
+script = ExtResource("4_0c8iv")
+
+[node name="map_center" type="Marker2D" parent="."]
+position = Vector2(243, 114)
+
+[node name="SpawnPlayer1" type="Marker2D" parent="." groups=["spawn_p1"]]
+position = Vector2(125, 165)
+
+[node name="SpawnPlayer2" type="Marker2D" parent="." groups=["spawn_p2"]]
+position = Vector2(352, 161)
+
+[node name="Pausa" parent="." instance=ExtResource("5_jxabh")]
+
+[node name="HUD" parent="." instance=ExtResource("6_rlqxi")]
+
+[node name="KillZone" parent="." instance=ExtResource("7_540la")]
+position = Vector2(-419, -133)
+scale = Vector2(4, 1)
+
+[node name="KillZone2" parent="." instance=ExtResource("7_540la")]
+position = Vector2(-59, -195)
+rotation = 1.57079
+scale = Vector2(2, 1)
+
+[node name="KillZone3" parent="." instance=ExtResource("7_540la")]
+position = Vector2(587, -199)
+rotation = 1.57079
+scale = Vector2(2, 1)
+
+[node name="KillZone4" parent="." instance=ExtResource("7_540la")]
+position = Vector2(-446, 346)
+scale = Vector2(4, 1)

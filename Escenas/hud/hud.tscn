@@ -1,0 +1,66 @@
+[gd_scene load_steps=6 format=3 uid="uid://dha4b3ad0npix"]
+
+[ext_resource type="Script" uid="uid://yay8nmdcygln" path="res://Escenas/1. UNISIERRA primer mapa/hud.gd" id="1_7q2p7"]
+[ext_resource type="FontFile" uid="uid://cfnjfill1pxhe" path="res://Escenas/Minecraft.ttf" id="1_kj20s"]
+
+[sub_resource type="Theme" id="Theme_7q2p7"]
+Label/font_sizes/font_size = 30
+Label/fonts/font = ExtResource("1_kj20s")
+
+[sub_resource type="LabelSettings" id="LabelSettings_50ujl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4sv1n"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_7q2p7")
+
+[node name="LivesP1" type="Label" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = -51.0
+offset_right = 33.0
+offset_bottom = -35.0
+grow_vertical = 0
+theme = SubResource("Theme_7q2p7")
+text = "❤️"
+label_settings = SubResource("LabelSettings_50ujl")
+
+[node name="LivesP2" type="Label" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 426.0
+offset_top = -53.0
+offset_right = 448.0
+offset_bottom = -37.0
+grow_vertical = 0
+theme = SubResource("Theme_7q2p7")
+text = "❤️"
+label_settings = SubResource("LabelSettings_4sv1n")
+
+[node name="DamageP1" type="Label" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = -31.0
+offset_right = 58.0
+grow_vertical = 0
+theme = SubResource("Theme_7q2p7")
+text = "0%"
+
+[node name="DamageP2" type="Label" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -50.0
+offset_top = -31.0
+offset_right = -7.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = SubResource("Theme_7q2p7")
+text = "0%"

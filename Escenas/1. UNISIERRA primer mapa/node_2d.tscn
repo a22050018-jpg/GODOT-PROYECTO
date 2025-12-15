@@ -1,0 +1,59 @@
+[gd_scene load_steps=7 format=3 uid="uid://bhe68m7a08mc7"]
+
+[ext_resource type="Script" uid="uid://3d2bq0xww2vd" path="res://Escenas/1. UNISIERRA primer mapa/node_2d.gd" id="1_oxiov"]
+[ext_resource type="PackedScene" uid="uid://d1j6a32ic0eyi" path="res://Escenas/Enemigo prueba/enemy.tscn" id="2_rj323"]
+[ext_resource type="PackedScene" uid="uid://dmcii46g52pd" path="res://Escenas/plataforma prueba/plataforma.tscn" id="3_p0f7t"]
+[ext_resource type="Script" uid="uid://ct2itf8m8m2kx" path="res://Escenas/1. UNISIERRA primer mapa/CameraFollow.gd" id="4_p0f7t"]
+[ext_resource type="PackedScene" uid="uid://dx3j3ikdtqfp6" path="res://Escenas/Pausa/pausa.tscn" id="4_rj323"]
+[ext_resource type="PackedScene" uid="uid://dha4b3ad0npix" path="res://Escenas/hud/hud.tscn" id="6_5mrb5"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_oxiov")
+
+[node name="Enemy" parent="." instance=ExtResource("2_rj323")]
+position = Vector2(54, -174)
+
+[node name="StaticBody2D" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(1, 23)
+
+[node name="StaticBody2D2" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(164, 23)
+
+[node name="StaticBody2D3" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(327, 23)
+
+[node name="StaticBody2D4" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(-160, 23)
+
+[node name="StaticBody2D5" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(395, -44)
+rotation = -1.57079
+
+[node name="StaticBody2D6" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(-228, -44)
+rotation = -1.57079
+
+[node name="StaticBody2D7" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(395, -206)
+rotation = -1.57079
+
+[node name="StaticBody2D8" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(298, -274)
+rotation = -3.14158
+
+[node name="StaticBody2D9" parent="." instance=ExtResource("3_p0f7t")]
+position = Vector2(1146, -615)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(104, -36)
+script = ExtResource("4_p0f7t")
+
+[node name="SpawnPlayer1" type="Marker2D" parent="."]
+position = Vector2(-198, -20)
+
+[node name="SpawnPlayer2" type="Marker2D" parent="."]
+position = Vector2(-114, -20)
+
+[node name="Pausa" parent="." instance=ExtResource("4_rj323")]
+
+[node name="HUD" parent="." instance=ExtResource("6_5mrb5")]

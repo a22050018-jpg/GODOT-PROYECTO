@@ -1,0 +1,133 @@
+[gd_scene load_steps=34 format=3 uid="uid://nxyn88ad2yb5"]
+
+[ext_resource type="Script" uid="uid://fhwk1x3npbcv" path="res://Escenas/1.1 personajes/Caballero/caballero.gd" id="1_bv546"]
+[ext_resource type="Texture2D" uid="uid://7dcxh422af1j" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-0.png" id="2_6iqkx"]
+[ext_resource type="Texture2D" uid="uid://bv34fxi1wotia" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-1.png" id="3_nahl1"]
+[ext_resource type="Texture2D" uid="uid://b1rdu1i2iossx" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-2.png" id="4_qvlxa"]
+[ext_resource type="Texture2D" uid="uid://cq8evrvrv3axk" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-3.png" id="5_qnukt"]
+[ext_resource type="Texture2D" uid="uid://caj8y3ch4ck0v" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-4.png" id="6_het7i"]
+[ext_resource type="Texture2D" uid="uid://r2e08thk3jrj" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-5.png" id="7_1r7pg"]
+[ext_resource type="Texture2D" uid="uid://cm18lua5y015m" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-6.png" id="8_h1m4t"]
+[ext_resource type="Texture2D" uid="uid://dk78hxywtupc" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-7.png" id="9_l6mcq"]
+[ext_resource type="Texture2D" uid="uid://cgkkbdbhwg5b0" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-8.png" id="10_080h4"]
+[ext_resource type="Texture2D" uid="uid://t8yp1u0toxl2" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/idle/caballero_Idle-9.png" id="11_u15y3"]
+[ext_resource type="Texture2D" uid="uid://crvmqrafe775o" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_0.png" id="12_xn7pl"]
+[ext_resource type="Texture2D" uid="uid://bdqlkmes8txbt" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_1.png" id="13_g0n6h"]
+[ext_resource type="Texture2D" uid="uid://rdhanmdsii2e" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_2.png" id="14_pfvjd"]
+[ext_resource type="Texture2D" uid="uid://bnauj5x7qu3mg" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_3.png" id="15_e2lt8"]
+[ext_resource type="Texture2D" uid="uid://cbrr65ok16d3w" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_4.png" id="16_nubo4"]
+[ext_resource type="Texture2D" uid="uid://y0t3r51dia2k" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_5.png" id="17_c0dva"]
+[ext_resource type="Texture2D" uid="uid://ckwa2pfff5v7u" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_6.png" id="18_ot0cu"]
+[ext_resource type="Texture2D" uid="uid://decp1cepauuyq" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_7.png" id="19_muj4k"]
+[ext_resource type="Texture2D" uid="uid://ld8657frcoyg" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_8.png" id="20_hyfud"]
+[ext_resource type="Texture2D" uid="uid://ba881pvwqwcua" path="res://Escenas/1.1 personajes/Caballero/Caballero(animaciones)/run/_Run_9.png" id="21_dtrx7"]
+
+[sub_resource type="Animation" id="Animation_g0n6h"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_6iqkx")]
+}
+
+[sub_resource type="Animation" id="Animation_xn7pl"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("2_6iqkx"), ExtResource("3_nahl1"), ExtResource("4_qvlxa"), ExtResource("5_qnukt"), ExtResource("6_het7i"), ExtResource("7_1r7pg"), ExtResource("8_h1m4t"), ExtResource("9_l6mcq"), ExtResource("10_080h4"), ExtResource("11_u15y3")]
+}
+
+[sub_resource type="Animation" id="Animation_svbbe"]
+resource_name = "walk"
+loop_mode = 1
+step = 0.111111
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.111111, 0.222222, 0.333333, 0.444444, 0.555556, 0.666667, 0.777778, 0.888889, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("12_xn7pl"), ExtResource("13_g0n6h"), ExtResource("14_pfvjd"), ExtResource("15_e2lt8"), ExtResource("16_nubo4"), ExtResource("17_c0dva"), ExtResource("18_ot0cu"), ExtResource("19_muj4k"), ExtResource("20_hyfud"), ExtResource("21_dtrx7")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pfvjd"]
+_data = {
+&"RESET": SubResource("Animation_g0n6h"),
+&"idle": SubResource("Animation_xn7pl"),
+&"walk": SubResource("Animation_svbbe")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_6iqkx"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xn7pl"]
+animation = &"walk"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nahl1"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_g0n6h"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pfvjd"]
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_npbwj"]
+states/idle/node = SubResource("AnimationNodeAnimation_6iqkx")
+states/idle/position = Vector2(331, 87)
+states/walk/node = SubResource("AnimationNodeAnimation_xn7pl")
+states/walk/position = Vector2(470, 87)
+transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_nahl1"), "idle", "walk", SubResource("AnimationNodeStateMachineTransition_g0n6h"), "walk", "idle", SubResource("AnimationNodeStateMachineTransition_pfvjd")]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uf8ba"]
+size = Vector2(16, 37.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4k0c4"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_bv546")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(4, -40)
+scale = Vector2(0.941667, 1)
+texture = ExtResource("2_6iqkx")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
+libraries = {
+&"": SubResource("AnimationLibrary_pfvjd")
+}
+autoplay = "idle"
+
+[node name="AnimationTree" type="AnimationTree" parent="Sprite2D"]
+tree_root = SubResource("AnimationNodeStateMachine_npbwj")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -19)
+shape = SubResource("RectangleShape2D_uf8ba")
+
+[node name="Attack1" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Attack1"]
+position = Vector2(28, -15)
+shape = SubResource("RectangleShape2D_4k0c4")
+disabled = true

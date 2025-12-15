@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://2o0bk7ccpsb1"]
+
+[ext_resource type="Texture2D" uid="uid://bcid2kcheflet" path="res://Escenas/1. UNISIERRA primer mapa/mapaSalonB.png" id="1_spnyv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y7ogc"]
+atlas = ExtResource("1_spnyv")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wuxe6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y7ogc")
+}],
+"loop": true,
+"name": &"new_animation_1",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iyv2j"]
+size = Vector2(378, 23)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-0.99999, 6)
+scale = Vector2(0.404297, 0.455778)
+sprite_frames = SubResource("SpriteFrames_wuxe6")
+animation = &"new_animation_1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_iyv2j")

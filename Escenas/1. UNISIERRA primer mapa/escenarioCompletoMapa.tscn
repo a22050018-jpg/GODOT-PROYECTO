@@ -1,0 +1,61 @@
+[gd_scene load_steps=8 format=3 uid="uid://dsn35v7dsk55o"]
+
+[ext_resource type="Texture2D" uid="uid://cue5kth1567bd" path="res://Escenas/1. UNISIERRA primer mapa/UNISIERRA pixelart.png" id="1_57j7g"]
+[ext_resource type="Script" uid="uid://chi0awg66ertc" path="res://Escenas/1. UNISIERRA primer mapa/escenario_completo_mapa.gd" id="1_4261a"]
+[ext_resource type="PackedScene" uid="uid://ci7ra8yq5ugxi" path="res://Escenas/1. UNISIERRA primer mapa/mapaUnisierra.tscn" id="2_oxiov"]
+[ext_resource type="PackedScene" uid="uid://dx3j3ikdtqfp6" path="res://Escenas/Pausa/pausa.tscn" id="4_4m3bq"]
+[ext_resource type="PackedScene" uid="uid://dha4b3ad0npix" path="res://Escenas/hud/hud.tscn" id="6_dkjtg"]
+[ext_resource type="PackedScene" uid="uid://bkggqadpbquqb" path="res://Escenas/KillZone/kill_zone.tscn" id="7_0637t"]
+[ext_resource type="Script" uid="uid://ct2itf8m8m2kx" path="res://Escenas/1. UNISIERRA primer mapa/CameraFollow.gd" id="7_g1auo"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4261a")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0.529412, 0.517647, 0.533333, 0.976471)
+offset_left = -174.0
+offset_top = -114.0
+offset_right = 646.0
+offset_bottom = 413.0
+texture = ExtResource("1_57j7g")
+expand_mode = 1
+
+[node name="StaticBody2D" parent="." instance=ExtResource("2_oxiov")]
+position = Vector2(240, 192)
+scale = Vector2(0.7, 0.7)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(240, 137)
+position_smoothing_speed = 1.0
+script = ExtResource("7_g1auo")
+
+[node name="map_center" type="Marker2D" parent="."]
+position = Vector2(243, 114)
+
+[node name="SpawnPlayer1" type="Marker2D" parent="." groups=["spawn_p1"]]
+position = Vector2(153, 170)
+
+[node name="SpawnPlayer2" type="Marker2D" parent="." groups=["spawn_p2"]]
+position = Vector2(324, 170)
+
+[node name="Pausa" parent="." instance=ExtResource("4_4m3bq")]
+
+[node name="HUD" parent="." instance=ExtResource("6_dkjtg")]
+
+[node name="KillZone" parent="." instance=ExtResource("7_0637t")]
+position = Vector2(-419, -133)
+scale = Vector2(4, 1)
+
+[node name="KillZone2" parent="." instance=ExtResource("7_0637t")]
+position = Vector2(-135, -193)
+rotation = 1.57079
+scale = Vector2(2, 1)
+
+[node name="KillZone3" parent="." instance=ExtResource("7_0637t")]
+position = Vector2(661, -199)
+rotation = 1.57079
+scale = Vector2(2, 1)
+
+[node name="KillZone4" parent="." instance=ExtResource("7_0637t")]
+position = Vector2(-454, 369)
+scale = Vector2(4, 1)

@@ -1,0 +1,50 @@
+[gd_resource type="Theme" load_steps=8 format=3 uid="uid://ck5wuqbmx6t0p"]
+
+[ext_resource type="FontFile" uid="uid://cfnjfill1pxhe" path="res://Escenas/Minecraft.ttf" id="1_x6pkv"]
+[ext_resource type="Texture2D" uid="uid://wyl5c3fdc775" path="res://Escenas/botonSelect.png" id="2_x6pkv"]
+[ext_resource type="Texture2D" uid="uid://cyudwyttt8c4l" path="res://Escenas/botonUnselect.png" id="3_3gcs8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m2ohe"]
+texture = ExtResource("2_x6pkv")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3gcs8"]
+texture = ExtResource("2_x6pkv")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rx1ym"]
+texture = ExtResource("2_x6pkv")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x6pkv"]
+texture = ExtResource("3_3gcs8")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[resource]
+Button/colors/font_color = Color(0.87451, 0.505882, 0.00392157, 1)
+Button/constants/outline_size = 3
+Button/font_sizes/font_size = 16
+Button/fonts/font = ExtResource("1_x6pkv")
+Button/icons/icon = null
+Button/styles/focus = SubResource("StyleBoxTexture_m2ohe")
+Button/styles/hover = SubResource("StyleBoxTexture_3gcs8")
+Button/styles/hover_pressed = SubResource("StyleBoxTexture_rx1ym")
+Button/styles/normal = SubResource("StyleBoxTexture_x6pkv")
+Label/colors/font_shadow_color = Color(0.194, 0.194, 0.194, 0.276)
+Label/constants/outline_size = 0
+Label/constants/shadow_offset_x = 3
+Label/constants/shadow_offset_y = 2
+Label/font_sizes/font_size = 14
+Label/fonts/font = ExtResource("1_x6pkv")

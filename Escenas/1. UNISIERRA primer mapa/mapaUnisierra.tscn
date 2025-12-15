@@ -1,0 +1,125 @@
+[gd_scene load_steps=15 format=3 uid="uid://ci7ra8yq5ugxi"]
+
+[ext_resource type="Texture2D" uid="uid://ci2c3d3qhkeh3" path="res://Escenas/1. UNISIERRA primer mapa/prueba de mapa-Sheet.png" id="1_woy48"]
+[ext_resource type="Texture2D" uid="uid://wnf8net8i56i" path="res://Escenas/punto.png" id="2_6601d"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6601d"]
+atlas = ExtResource("1_woy48")
+region = Rect2(0, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ro34w"]
+atlas = ExtResource("1_woy48")
+region = Rect2(480, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1xis"]
+atlas = ExtResource("1_woy48")
+region = Rect2(960, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b44qa"]
+atlas = ExtResource("1_woy48")
+region = Rect2(1440, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bfbfc"]
+atlas = ExtResource("1_woy48")
+region = Rect2(1920, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bcu31"]
+atlas = ExtResource("1_woy48")
+region = Rect2(2400, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63lo6"]
+atlas = ExtResource("1_woy48")
+region = Rect2(2880, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jjooc"]
+atlas = ExtResource("1_woy48")
+region = Rect2(3360, 0, 480, 480)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkbd6"]
+atlas = ExtResource("1_woy48")
+region = Rect2(3840, 0, 480, 480)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wuxe6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6601d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ro34w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1xis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b44qa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bfbfc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bcu31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_63lo6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jjooc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkbd6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 3.5
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iyv2j"]
+size = Vector2(366, 23)
+
+[sub_resource type="Environment" id="Environment_6601d"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 0.95
+fog_light_energy = 16.0
+fog_density = 1.0
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-2, 3)
+scale = Vector2(0.8375, 0.902083)
+sprite_frames = SubResource("SpriteFrames_wuxe6")
+autoplay = "default"
+frame_progress = 0.695236
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2, -9)
+shape = SubResource("RectangleShape2D_iyv2j")
+
+[node name="Punto" type="Sprite2D" parent="."]
+self_modulate = Color(15.469, 8.84, 0, 1)
+position = Vector2(-121, -137)
+scale = Vector2(0.35625, 0.0875001)
+texture = ExtResource("2_6601d")
+
+[node name="Punto2" type="Sprite2D" parent="."]
+self_modulate = Color(15.469, 8.84, 0, 1)
+position = Vector2(-168, -137)
+scale = Vector2(0.35625, 0.0875001)
+texture = ExtResource("2_6601d")
+
+[node name="Punto3" type="Sprite2D" parent="."]
+self_modulate = Color(15.469, 8.84, 0, 1)
+position = Vector2(118, -137)
+scale = Vector2(0.35625, 0.0875001)
+texture = ExtResource("2_6601d")
+
+[node name="Punto4" type="Sprite2D" parent="."]
+self_modulate = Color(15.469, 8.84, 0, 1)
+position = Vector2(164, -137)
+scale = Vector2(0.35625, 0.0875001)
+texture = ExtResource("2_6601d")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_6601d")

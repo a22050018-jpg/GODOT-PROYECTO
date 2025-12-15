@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmcii46g52pd"]
+
+[ext_resource type="Texture2D" uid="uid://dqo8rtwunlmyx" path="res://Escenas/plataforma prueba/pared.jpg" id="1_bon5w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3am5b"]
+size = Vector2(164, 29)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+position = Vector2(43, 25)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.573427, 0.1425)
+texture = ExtResource("1_bon5w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_3am5b")

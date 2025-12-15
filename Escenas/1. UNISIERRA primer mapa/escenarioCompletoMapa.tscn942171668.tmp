@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://dsn35v7dsk55o"]
+
+[ext_resource type="Texture2D" uid="uid://cue5kth1567bd" path="res://Escenas/1. UNISIERRA primer mapa/UNISIERRA pixelart.png" id="1_57j7g"]
+[ext_resource type="Script" uid="uid://chi0awg66ertc" path="res://Escenas/1. UNISIERRA primer mapa/escenario_completo_mapa.gd" id="1_4261a"]
+[ext_resource type="PackedScene" uid="uid://ci7ra8yq5ugxi" path="res://Escenas/1. UNISIERRA primer mapa/mapaUnisierra.tscn" id="2_oxiov"]
+[ext_resource type="PackedScene" uid="uid://dx3j3ikdtqfp6" path="res://Escenas/Pausa/pausa.tscn" id="4_4m3bq"]
+[ext_resource type="Script" uid="uid://ct2itf8m8m2kx" path="res://Escenas/1. UNISIERRA primer mapa/CameraFollow.gd" id="7_g1auo"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4261a")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0.529412, 0.517647, 0.533333, 0.976471)
+offset_left = -174.0
+offset_top = -114.0
+offset_right = 646.0
+offset_bottom = 413.0
+texture = ExtResource("1_57j7g")
+expand_mode = 1
+
+[node name="StaticBody2D" parent="." instance=ExtResource("2_oxiov")]
+position = Vector2(240, 192)
+scale = Vector2(0.7, 0.7)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(240, 137)
+script = ExtResource("7_g1auo")
+
+[node name="SpawnPlayer1" type="Marker2D" parent="."]
+position = Vector2(153, 170)
+
+[node name="SpawnPlayer2" type="Marker2D" parent="."]
+position = Vector2(324, 170)
+
+[node name="Pausa" parent="." instance=ExtResource("4_4m3bq")]

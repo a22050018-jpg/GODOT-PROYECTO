@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8fn8l2rmpckn"]
+
+[ext_resource type="Script" uid="uid://dwjgcjtl75bax" path="res://Escenas/3. Seleccion de mapa/seleccion_de_mapa.gd" id="1_5xe0n"]
+[ext_resource type="Texture2D" uid="uid://6poqgdxp6rp4" path="res://Escenas/3. Seleccion de mapa/32x32.png" id="2_i1s8s"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5xe0n")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.493545, 0.493546, 0.493546, 1)
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 14.0
+offset_right = 800.0
+offset_bottom = 2408.0
+
+[node name="escenarioCompletoMapa" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_i1s8s")
+
+[node name="node_2d" type="TextureButton" parent="GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("2_i1s8s")
+
+[node name="ConfirmarMapa" type="Button" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 233.0
+offset_right = 95.0
+offset_bottom = 264.0
+text = "Confirmar"
+
+[connection signal="pressed" from="ConfirmarMapa" to="." method="_on_confirmar_pressed"]

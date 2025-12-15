@@ -1,0 +1,92 @@
+[gd_scene load_steps=8 format=3 uid="uid://cdyvfissys4dy"]
+
+[ext_resource type="Script" uid="uid://mk5lx0fj5wo2" path="res://Escenas/Menu Principal/menu_principal.gd" id="1_hkfsm"]
+[ext_resource type="Texture2D" uid="uid://bcdbsww2bpavs" path="res://Escenas/Menu Principal/UNISIERRA.png" id="2_076ym"]
+[ext_resource type="Texture2D" uid="uid://cegk62vm2xr3g" path="res://Escenas/Menu Principal/Logo_ISC_unisierra.png" id="3_dk1px"]
+[ext_resource type="Texture2D" uid="uid://bce352xuk3haj" path="res://Escenas/Menu Principal/fotoMenuDos.png" id="4_076ym"]
+[ext_resource type="Theme" uid="uid://cliuats6jc413" path="res://Escenas/botones.tres" id="5_076ym"]
+[ext_resource type="PackedScene" uid="uid://bji6pr33146k3" path="res://Escenas/Menu Principal/LeafSpawner.tscn" id="6_dk1px"]
+[ext_resource type="AudioStream" uid="uid://c4a4dhynphrml" path="res://Escenas/musica/musicaMenuPrincipal.mp3" id="7_u3wrx"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hkfsm")
+metadata/_edit_lock_ = true
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.281187, 0.281187, 0.281187, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -30.0
+offset_bottom = 44.0
+grow_horizontal = 0
+texture = ExtResource("2_076ym")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 48.0
+texture = ExtResource("3_dk1px")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+z_index = -1
+layout_mode = 0
+offset_left = 1.0
+offset_right = 495.0
+offset_bottom = 270.0
+texture = ExtResource("4_076ym")
+expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 171.0
+offset_top = 179.0
+offset_right = 314.0
+offset_bottom = 267.0
+alignment = 1
+
+[node name="Play" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("5_076ym")
+text = "Jugar"
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("5_076ym")
+text = "Opciones"
+
+[node name="Button4" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("5_076ym")
+text = "Salir"
+
+[node name="LeafSpawner" parent="." instance=ExtResource("6_dk1px")]
+position = Vector2(105, -7)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_u3wrx")
+volume_db = -43.875
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_button_4_pressed"]

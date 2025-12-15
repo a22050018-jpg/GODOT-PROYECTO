@@ -1,0 +1,37 @@
+[gd_resource type="Theme" load_steps=9 format=3 uid="uid://cliuats6jc413"]
+
+[ext_resource type="FontFile" uid="uid://cfnjfill1pxhe" path="res://Escenas/Minecraft.ttf" id="1_3vgen"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hf1r1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mbw3a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3vgen"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3whp1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oa4vu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vwr8q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yunol"]
+
+[resource]
+Button/colors/font_color = Color(0.87451, 0.505882, 0.00392157, 1)
+Button/constants/outline_size = 3
+Button/font_sizes/font_size = 24
+Button/fonts/font = ExtResource("1_3vgen")
+Button/icons/icon = null
+Button/styles/disabled = SubResource("StyleBoxEmpty_hf1r1")
+Button/styles/focus = SubResource("StyleBoxEmpty_mbw3a")
+Button/styles/hover = SubResource("StyleBoxEmpty_3vgen")
+Button/styles/hover_pressed = SubResource("StyleBoxEmpty_3whp1")
+Button/styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_oa4vu")
+Button/styles/normal = SubResource("StyleBoxEmpty_vwr8q")
+Button/styles/pressed = SubResource("StyleBoxEmpty_yunol")
+Label/colors/font_shadow_color = Color(0.194, 0.194, 0.194, 0.276)
+Label/constants/outline_size = 0
+Label/constants/shadow_offset_x = 3
+Label/constants/shadow_offset_y = 2
+Label/font_sizes/font_size = 14
+Label/fonts/font = ExtResource("1_3vgen")

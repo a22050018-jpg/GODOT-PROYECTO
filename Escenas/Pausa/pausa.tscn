@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3 uid="uid://dx3j3ikdtqfp6"]
+
+[ext_resource type="Script" uid="uid://b6d7mjgn0hu2u" path="res://Escenas/Pausa/pausa.gd" id="1_0dilg"]
+[ext_resource type="Theme" uid="uid://ck5wuqbmx6t0p" path="res://Escenas/new_theme.tres" id="2_yoqfq"]
+
+[node name="Pausa" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_0dilg")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.129558, 0.129559, 0.129558, 0.529412)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.0
+offset_top = -28.0
+offset_right = 61.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="volverAElegir" type="Button" parent="ColorRect/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_yoqfq")
+text = "Volver a elegir"
+
+[node name="Salir2" type="Button" parent="ColorRect/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_yoqfq")
+text = "Opciones"
+
+[node name="Salir" type="Button" parent="ColorRect/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_yoqfq")
+text = "Salir"
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/volverAElegir" to="." method="_on_volver_a_elegir_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/Salir" to="." method="_on_salir_pressed"]

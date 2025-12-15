@@ -1,0 +1,330 @@
+[gd_scene load_steps=51 format=3 uid="uid://coy8fenunbu0q"]
+
+[ext_resource type="Script" uid="uid://bejd545a7pgjm" path="res://Escenas/1.1 personajes/Samurai/samuria.gd" id="1_1rxcq"]
+[ext_resource type="Texture2D" uid="uid://b0rqat8wh5fgj" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_1.png" id="2_jwsec"]
+[ext_resource type="Texture2D" uid="uid://dvmyy4uhyc0pc" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_2.png" id="3_8exrm"]
+[ext_resource type="Texture2D" uid="uid://b168iwr3wlpt" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_3.png" id="4_yxjhd"]
+[ext_resource type="Texture2D" uid="uid://uc6da3j2wvmm" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_4.png" id="5_y3fbc"]
+[ext_resource type="Texture2D" uid="uid://co1u83uwqy0xd" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_5.png" id="6_awa22"]
+[ext_resource type="Texture2D" uid="uid://bfo0l3gr5jmcl" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_6.png" id="7_pjqk8"]
+[ext_resource type="Texture2D" uid="uid://b6m8k4ljx67k6" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_7.png" id="8_r5ad4"]
+[ext_resource type="Texture2D" uid="uid://c3mspniu43txi" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_8.png" id="9_008er"]
+[ext_resource type="Texture2D" uid="uid://dnlbiwh2huw6i" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_9.png" id="10_d6v2s"]
+[ext_resource type="Texture2D" uid="uid://6qgkoh2ilx3f" path="res://Escenas/1.1 personajes/Samurai/samurai idle/idle_frame_10.png" id="11_ttr5w"]
+[ext_resource type="Texture2D" uid="uid://48x0l76kjhri" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_1.png" id="12_xqv88"]
+[ext_resource type="Texture2D" uid="uid://m5fetwvyvhev" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_2.png" id="13_1xvoc"]
+[ext_resource type="Texture2D" uid="uid://sucexwx78hhs" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_3.png" id="14_womaw"]
+[ext_resource type="Texture2D" uid="uid://cbaxe5p2av0hf" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_4.png" id="15_ghbgq"]
+[ext_resource type="Texture2D" uid="uid://c1l2cqlpg4q1q" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_5.png" id="16_vlmgj"]
+[ext_resource type="Texture2D" uid="uid://s224bmult6ab" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_6.png" id="17_rr1ul"]
+[ext_resource type="Texture2D" uid="uid://bb33iwybgv7qe" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_7.png" id="18_450sq"]
+[ext_resource type="Texture2D" uid="uid://clrocji7u0cgt" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_8.png" id="19_tnn3w"]
+[ext_resource type="Texture2D" uid="uid://qayb6xb7jrti" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_9.png" id="20_1houh"]
+[ext_resource type="Texture2D" uid="uid://drmfdb3lc4md3" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_10.png" id="21_1sjs2"]
+[ext_resource type="Texture2D" uid="uid://bwlniwmvb1vnf" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_11.png" id="22_3dynd"]
+[ext_resource type="Texture2D" uid="uid://bcmoe0oa6cvni" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_12.png" id="23_msoe1"]
+[ext_resource type="Texture2D" uid="uid://bywomi0gplx48" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_13.png" id="24_3b06w"]
+[ext_resource type="Texture2D" uid="uid://c1ri2ffxyrqjo" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_14.png" id="25_dfox5"]
+[ext_resource type="Texture2D" uid="uid://dpoxobyv82cf0" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_15.png" id="26_rmxuo"]
+[ext_resource type="Texture2D" uid="uid://fai1jlba8ffd" path="res://Escenas/1.1 personajes/Samurai/samurai run/run_frame_16.png" id="27_wr58f"]
+[ext_resource type="Texture2D" uid="uid://da2q0lknffoy" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_0.png" id="28_r5ad4"]
+[ext_resource type="Texture2D" uid="uid://dtwulsbasigou" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_1.png" id="29_008er"]
+[ext_resource type="Texture2D" uid="uid://c6khhrxrf7d4e" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_2.png" id="30_d6v2s"]
+[ext_resource type="Texture2D" uid="uid://by5plm6v6ic7j" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_3.png" id="31_ttr5w"]
+[ext_resource type="Texture2D" uid="uid://bq6p6bfcv2avy" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_4.png" id="32_xqv88"]
+[ext_resource type="Texture2D" uid="uid://csf00w87vllcr" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_5.png" id="33_1xvoc"]
+[ext_resource type="Texture2D" uid="uid://c7tp4lq4nlgmi" path="res://Escenas/1.1 personajes/Samurai/samurai attack/attack_frame_6.png" id="34_womaw"]
+
+[sub_resource type="Animation" id="Animation_6q41g"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_jwsec")]
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CollisionShape2D:scale:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../CollisionShape2D:scale:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../CollisionShape2D:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(4, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../CollisionShape2D:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-17, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../Attack1/CollisionShape2D:disabled")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_jwsec"]
+resource_name = "attack"
+step = 0.142857
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.142857, 0.285714, 0.428571, 0.571429, 0.714286, 0.857143),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("28_r5ad4"), ExtResource("29_008er"), ExtResource("30_d6v2s"), ExtResource("31_ttr5w"), ExtResource("32_xqv88"), ExtResource("33_1xvoc"), ExtResource("34_womaw")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../Attack1/CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.571429, 0.857143),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_lwjj7"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("2_jwsec"), ExtResource("3_8exrm"), ExtResource("4_yxjhd"), ExtResource("5_y3fbc"), ExtResource("6_awa22"), ExtResource("7_pjqk8"), ExtResource("8_r5ad4"), ExtResource("9_008er"), ExtResource("10_d6v2s"), ExtResource("11_ttr5w")]
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CollisionShape2D:scale:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../CollisionShape2D:scale:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../CollisionShape2D:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../CollisionShape2D:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(-17, -0.25, 0, 0.25, 0, -17, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="Animation" id="Animation_1rxcq"]
+resource_name = "walk"
+loop_mode = 1
+step = 0.0625
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0625, 0.125, 0.1875, 0.25, 0.3125, 0.375, 0.4375, 0.5, 0.5625, 0.625, 0.6875, 0.75, 0.8125, 0.875, 0.9375),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("12_xqv88"), ExtResource("13_1xvoc"), ExtResource("14_womaw"), ExtResource("15_ghbgq"), ExtResource("16_vlmgj"), ExtResource("17_rr1ul"), ExtResource("18_450sq"), ExtResource("19_tnn3w"), ExtResource("20_1houh"), ExtResource("21_1sjs2"), ExtResource("22_3dynd"), ExtResource("23_msoe1"), ExtResource("24_3b06w"), ExtResource("25_dfox5"), ExtResource("26_rmxuo"), ExtResource("27_wr58f")]
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../CollisionShape2D:scale:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1.7, -0.25, 0, 0.25, 0, 1.7, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../CollisionShape2D:scale:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../CollisionShape2D:position:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(4, -0.25, 0, 0.25, 0, 4, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../CollisionShape2D:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(-17, -0.25, 0, 0.25, 0, -17, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ugcmy"]
+_data = {
+&"RESET": SubResource("Animation_6q41g"),
+&"attack": SubResource("Animation_jwsec"),
+&"idle": SubResource("Animation_lwjj7"),
+&"walk": SubResource("Animation_1rxcq")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_r5ad4"]
+animation = &"attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_6q41g"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_jwsec"]
+animation = &"walk"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ugcmy"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8exrm"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_yxjhd"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_r5ad4"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_008er"]
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_m02he"]
+states/Start/position = Vector2(252, 95.5926)
+states/attack/node = SubResource("AnimationNodeAnimation_r5ad4")
+states/attack/position = Vector2(421.308, 223.593)
+states/idle/node = SubResource("AnimationNodeAnimation_6q41g")
+states/idle/position = Vector2(421.308, 97.5926)
+states/walk/node = SubResource("AnimationNodeAnimation_jwsec")
+states/walk/position = Vector2(564.412, 95.5926)
+transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_ugcmy"), "idle", "walk", SubResource("AnimationNodeStateMachineTransition_8exrm"), "walk", "idle", SubResource("AnimationNodeStateMachineTransition_yxjhd"), "idle", "attack", SubResource("AnimationNodeStateMachineTransition_r5ad4"), "attack", "idle", SubResource("AnimationNodeStateMachineTransition_008er")]
+graph_offset = Vector2(66.1924, 25.9586)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gjxhq"]
+size = Vector2(12.875, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r5ad4"]
+size = Vector2(15, 30.5)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_1rxcq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -34)
+texture = ExtResource("2_jwsec")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
+libraries = {
+&"": SubResource("AnimationLibrary_ugcmy")
+}
+autoplay = "idle"
+
+[node name="AnimationTree" type="AnimationTree" parent="Sprite2D"]
+tree_root = SubResource("AnimationNodeStateMachine_m02he")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(4, -17)
+shape = SubResource("RectangleShape2D_gjxhq")
+
+[node name="Attack1" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Attack1"]
+position = Vector2(37, -16)
+shape = SubResource("RectangleShape2D_r5ad4")
+disabled = true

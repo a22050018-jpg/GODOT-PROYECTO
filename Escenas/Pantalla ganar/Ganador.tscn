@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://cufxokesghcbq"]
+
+[ext_resource type="Script" uid="uid://djrvxoxmgf5hm" path="res://Escenas/Pantalla ganar/ganador.gd" id="1_auor4"]
+[ext_resource type="Theme" uid="uid://cliuats6jc413" path="res://Escenas/botones.tres" id="1_jpomv"]
+
+[node name="Ganador" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_auor4")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 157.0
+offset_top = 127.0
+offset_right = 197.0
+offset_bottom = 150.0
+
+[node name="Volver" type="Button" parent="."]
+offset_left = 170.0
+offset_top = 190.0
+offset_right = 291.0
+offset_bottom = 230.0
+theme = ExtResource("1_jpomv")
+text = "Volver"
+
+[connection signal="pressed" from="Volver" to="." method="_on_volver_pressed"]
